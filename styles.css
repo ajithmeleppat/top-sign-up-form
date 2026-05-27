@@ -1,0 +1,108 @@
+@import url(https://fonts.bunny.net/css?family=almendra:700);
+
+body{
+  display: flex;
+  height: 100vh;
+}
+main{
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+}
+
+aside{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-image: url("images/sander-traa-KUjisHUDwV0-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+#logo-container{
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  color: white;
+  margin-top: auto;
+  font-family: 'Almendra';
+  font-size: xx-large;
+}
+
+#logo-container img{
+  height: 10rem;
+  width: auto;
+}
+#photo-credit{
+  color: white;
+  margin-top: auto;
+}
+
+#photo-credit a{
+  color: white
+}
+#content{
+  padding-left: 20px;
+}
+
+#intro{
+  padding-top: 100px;
+  font-weight: 900;
+}
+
+#form{
+  backface-visibility: visible;
+}
+
+.form-row {
+  display: flex;
+  gap:30px; 
+  width: 80%;
+  flex-wrap: wrap;
+  margin-bottom: 5px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.form-group{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+
+.form-group label{
+  margin-bottom: 2px;
+  font-weight: 100;
+}
+
+.submit{
+  padding-top: 30px
+}
+
+input{
+  border: 1px solid;
+  padding: 5px;
+}
+
+input:user-invalid{
+  border-color: red;
+}
+
+input:user-valid{
+  border-color: green;
+}
+
+input:focus{
+  outline-color: blue;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.submit button{
+  background-color: rgb(96, 90, 90);
+  color: rgb(239, 232, 232);
+}
